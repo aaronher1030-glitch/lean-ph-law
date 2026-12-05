@@ -32,7 +32,7 @@ inductive FaultKind where
   | definitionRefMissing | wrongReference
   | duplicateDesignation | designationGap | unbalancedParens
   | typo | missingWord | punctuation | compilerFlagged
-  | contradiction | circular | undefinedTerm | impossibleCondition | numericInconsistency
+  | contradiction | circular | undefinedTerm | impossibleCondition | numericInconsistency | conflictingDefinition
   | expired | staleName
   deriving DecidableEq, Repr, Inhabited
 
@@ -41,7 +41,7 @@ def FaultKind.family : FaultKind → Family
   | .definitionRefMissing | .wrongReference => .reference
   | .duplicateDesignation | .designationGap | .unbalancedParens => .structure
   | .typo | .missingWord | .punctuation | .compilerFlagged => .text
-  | .contradiction | .circular | .undefinedTerm | .impossibleCondition | .numericInconsistency => .logic
+  | .contradiction | .circular | .undefinedTerm | .impossibleCondition | .numericInconsistency | .conflictingDefinition => .logic
   | .expired | .staleName => .currency
 
 /-- Parenthesis balance of some words: (final depth, lowest depth reached). -/
@@ -61,14 +61,16 @@ inductive Evidence where
   | duplicate (s : Sec) (path : String)
   /-- the words name a level ("paragraph (b)") at which the designation does not exist, and another level has it -/
   | levelSlip (s : Sec) (said fits : String)
-  /-- a designation is skipped: the parent has `before` and `after` and nothing between -/
-  | gap (s : Sec) (skipped : String)
+  /-- a designation is skipped: the section has `before` and `after` and not `skipped`, which falls between them -/
+  | gap (s : Sec) (before skipped after : String)
   /-- the provision's own words (quoted words removed), whose parentheses do not balance -/
   | parens (words : List Char)
   /-- the official compiler's note on the enacted words ("So in original. Probably should be ...") -/
   | compilerNote (note : String)
   /-- a reading of the quoted words, confirmed by a second reviewer against the text -/
   | reading (quote why : String)
+  /-- the same term defined, with "means", at `other` too, in an overlapping scope; `why` is the reviewed reading -/
+  | overlap (other : Loc) (term why : String)
   deriving Repr, Inhabited
 
 /-- What the kernel can check about a piece of evidence. For the first seven forms this is the fault itself. -/
@@ -78,14 +80,15 @@ def Evidence.check : Evidence → Bool
   | .notAmong n _ ns => !ns.contains n
   | .duplicate s p => decide (s.count p ≥ 2)
   | .levelSlip s a b => !s.has a && s.has b
-  | .gap s p => !s.has p
+  | .gap s a p b => s.has a && !s.has p && s.has b
   | .parens w => let (d, lo) := parenBalance w; d != 0 || lo < 0
   | .compilerNote n => n.length > 0
   | .reading q _ => q.length > 0
+  | .overlap o t _ => o.valid && t.length > 0
 
 /-- Whether the evidence proves the fault (as opposed to recording a note or a reviewed reading). -/
 def Evidence.proves : Evidence → Bool
-  | .compilerNote _ | .reading _ _ => false
+  | .compilerNote _ | .reading _ _ | .overlap _ _ _ => false
   | _ => true
 
 structure Fault where
@@ -101,6 +104,6 @@ structure Fault where
   note : String := ""
   deriving Repr, Inhabited
 
-def Fault.ok (f : Fault) : Bool := f.site.sec.has f.site.path && f.evidence.check
+def Fault.ok (f : Fault) : Bool := f.site.valid && f.evidence.check
 
 end UsLaw
