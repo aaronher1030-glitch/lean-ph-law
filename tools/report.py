@@ -31,12 +31,19 @@ const = [json.loads(l) for l in open(B / "sections/const.jsonl", encoding="utf-8
 refs = load("refs_stats.json", {})
 faults = [json.loads(l) for l in open(L / "data/faults.jsonl", encoding="utf-8")] if (L / "data/faults.jsonl").exists() else []
 rules = load("rules_stats.json", {})
+# the corpora beyond the two codes (gen_ext.py, gen_rules.py --corpora stat,pres,scotus,guid)
+EXT = [("stat", "Statutes outside the Code"), ("pres", "Presidential instruments"), ("scotus", "Supreme Court holdings"),
+       ("guid", "Agency guidance")]
+ext_refs = load("ext/refs_stats.json", {})
+ext_rules = load("ext/rules_stats.json", {})
+ext_src = {c: load(f"ext/{c}_stats.json", {}) for c, _ in EXT}
 theorems = Counter()
 files = Counter()
 for f in (L / "UsLaw").rglob("*.lean"):
     layer = f.relative_to(L / "UsLaw").parts[0]
-    layer = {"Usc": "Structure and references", "Cfr": "Structure and references", "Const": "Constitution", "Rules": "Rules",
-             "Faults": "Faults", "Kernel": "Kernel"}.get(layer.replace(".lean", ""), layer)
+    layer = {"Usc": "Structure and references", "Cfr": "Structure and references", "Structure": "Structure and references", "Const": "Constitution", "Rules": "Rules",
+             "Faults": "Faults", "Kernel": "Kernel", "Stat": "Beyond the codes", "Pres": "Beyond the codes",
+             "Scotus": "Beyond the codes", "Guid": "Beyond the codes"}.get(layer.replace(".lean", ""), layer)
     txt = f.read_text(encoding="utf-8")
     theorems[layer] += len(re.findall(r"^theorem ", txt, re.M))
     files[layer] += 1
@@ -44,7 +51,8 @@ for f in (L / "UsLaw").rglob("*.lean"):
 fam = Counter((f["family"]) for f in faults)
 kind = Counter((f["family"], f["kind"]) for f in faults)
 proved = Counter((f["family"], f["kind"]) for f in faults if f["proved_in_lean"])
-corp = Counter(("usc" if "/usc/" in f["provision"] else "cfr" if "/cfr/" in f["provision"] else "const", f["family"]) for f in faults)
+CORP = {"usc": "usc", "cfr": "cfr", "pl": "stat", "pres": "pres", "scotus": "scotus", "fr": "guid"}
+corp = Counter((CORP.get(f["provision"].split("/")[2], "const"), f["family"]) for f in faults)
 KDESC = {
     "danglingRef": "cites a provision that does not exist", "refToInactive": "cites a provision that is repealed, omitted or transferred",
     "wrongLevelWord": "names the wrong level (\"paragraph (b)\" for a subsection)", "refToReserved": "cites a reserved CFR part or section",
@@ -57,12 +65,15 @@ KDESC = {
     "undefinedTerm": "a term used as defined but never defined", "impossibleCondition": "a condition that can never hold",
     "numericInconsistency": "figures that disagree", "conflictingDefinition": "one term given two meanings in overlapping scopes, with no rule of priority",
     "expired": "a deadline or period long passed, still worded as live", "staleName": "an office, agency or Act named as current that no longer exists under that name",
+    "heldUnconstitutional": "a provision the Supreme Court held unconstitutional, still in the Code as it stood",
 }
 out = []
 w = out.append
 w("# Report\n")
 w("Figures for the build in this commit. Sources: US Code release point 119-149 (Public Law 119-149, 23 Nov 2026); eCFR of 3 Dec 2026; "
-  "the Constitution as amended (GPO, House Document 110-50).\n")
+  "the Constitution as amended (GPO, House Document 110-50)" + ("; the Federal Register (1994 on) and public laws of the 119th Congress "
+  "(govinfo); the United States Reports and slip opinions (Supreme Court); the Library of Congress tables of laws held unconstitutional "
+  "and of decisions overruled" if ext_refs else "") + ".\n")
 w("## Coverage\n")
 w("| | Constitution | US Code | CFR |\n|---|---:|---:|---:|")
 w(f"| Units (sections) | {len(const)} | {fmt(st['usc','sections'])} | {fmt(st['cfr','sections'])} |")
@@ -83,6 +94,42 @@ if rules:
     for k, v in sorted(rk.items(), key=lambda kv: -kv[1]):
         w(f"| {k} | {fmt(v)} |")
     w("")
+if ext_refs:
+    w("## Beyond the codes\n")
+    w("Law in force that the two codes do not hold: statutes outside the Code (the Code's statutory notes that carry law, and "
+      "every public law of the 119th Congress), presidential instruments in force (executive orders, proclamations of lasting "
+      "effect, the latest continuation of each national emergency, reorganization plans), the Supreme Court's holdings since "
+      "October Term 2007, and agency guidance (interpretive rules and policy statements) not withdrawn.\n")
+    w("| | " + " | ".join(n for c, n in EXT if c in ext_refs) + " |\n|---|" + "---:|" * sum(1 for c, _ in EXT if c in ext_refs))
+    cs = [c for c, _ in EXT if c in ext_refs]
+    w("| Units | " + " | ".join(fmt(ext_refs[c].get("units", 0)) for c in cs) + " |")
+    w("| of which in force | " + " | ".join(fmt(ext_refs[c].get("units in force", 0)) for c in cs) + " |")
+    w("| Subdivisions | " + " | ".join(fmt(ext_refs[c].get("subdivisions", 0)) for c in cs) + " |")
+    w("| References read | " + " | ".join(fmt(ext_refs[c].get("references read", 0)) for c in cs) + " |")
+    w("| proved (to a provision in force) | " + " | ".join(fmt(ext_refs[c].get("references proved exact", 0)) for c in cs) + " |")
+    w("| proved at the cited section | " + " | ".join(fmt(ext_refs[c].get("references proved section", 0)) for c in cs) + " |")
+    w("| outside the build (counted, not checked) | " + " | ".join(
+        fmt(sum(v for k, v in ext_refs[c].items() if k.startswith("references outside"))) for c in cs) + " |")
+    if ext_rules:
+        w("| Rules | " + " | ".join(fmt(ext_rules.get(c, {}).get("norms kept", 0)) for c in cs) + " |")
+    w("| Faults | " + " | ".join(fmt(sum(v for (k, fa), v in corp.items() if k == c)) for c in cs) + " |")
+    w("")
+    cand = {c: sum(v for k, v in ext_refs[c].items() if k.startswith("candidate ")) for c in cs}
+    held_n = kind.get(("currency", "heldUnconstitutional"), 0)
+    if any(cand.values()):
+        w("References that resolve to no provision in force (" + "; ".join(f"{dict(EXT)[c]} {fmt(cand[c])}" for c in cs if cand[c])
+          + ") await the second reading that the codes' candidates had, and are not counted as faults yet.\n")
+    if held_n:
+        w(f"The Supreme Court's holdings give the {fmt(held_n)} `heldUnconstitutional` faults below, which sit on the Code provisions "
+          "they concern.\n")
+    notes = []
+    for c, n in EXT:
+        left = {k: v for k, v in ext_src.get(c, {}).items() if "left out" in k or "not in force" in k or "revoked" in k
+                or "withdrawn" in k or "superseded" in k or "overruled" in k or "spent" in k}
+        if left:
+            notes.append(f"{n}: " + "; ".join(f"{k} {fmt(v)}" for k, v in sorted(left.items())))
+    if notes:
+        w("Left out or marked not in force: " + ". ".join(notes) + ".\n")
 w("## Faults\n")
 w(f"{fmt(len(faults))} faults, {fmt(sum(1 for f in faults if f['proved_in_lean']))} of them proved from the official structure. "
   "Every fault is a `Fault` value in `UsLaw/Faults` (with a theorem that it sits on an existing provision and its evidence checks) "
@@ -91,22 +138,25 @@ w("| Family | Kind | What | Faults | Proved |\n|---|---|---|---:|---:|")
 for (fa, k), v in sorted(kind.items(), key=lambda kv: (["reference", "structure", "text", "logic", "currency"].index(kv[0][0]), -kv[1])):
     w(f"| {fa} | {k} | {KDESC.get(k, '')} | {fmt(v)} | {fmt(proved[(fa, k)])} |")
 w(f"| **all** | | | **{fmt(len(faults))}** | **{fmt(sum(proved.values()))}** |\n")
-w("| Family | US Code | CFR |\n|---|---:|---:|")
+cols = ["usc", "cfr"] + [c for c, _ in EXT if any(k == c for k, _ in corp)]
+names = {"usc": "US Code", "cfr": "CFR", "stat": "Statutes", "pres": "Presidential", "scotus": "Supreme Court", "guid": "Guidance"}
+w("| Family | " + " | ".join(names[c] for c in cols) + " |\n|---|" + "---:|" * len(cols))
 for fa in ["reference", "structure", "text", "logic", "currency"]:
-    w(f"| {fa} | {fmt(corp[('usc', fa)])} | {fmt(corp[('cfr', fa)])} |")
+    w(f"| {fa} | " + " | ".join(fmt(corp[(c, fa)]) for c in cols) + " |")
 w("")
 w("Sources of faults: the mechanical checks (references, designations, parentheses), judged by a second reader where the structure alone "
   "could mislead; the official compiler's own \"So in original\" notes; a reading of every section, each reported fault confirmed by a "
   "second reviewer; and a comparison of every definition with every other of the same term.\n")
 w("## Lean\n")
 w("| Layer | Files | Theorems |\n|---|---:|---:|")
-for k in ["Kernel", "Constitution", "Structure and references", "Rules", "Faults"]:
+for k in ["Kernel", "Constitution", "Structure and references", "Beyond the codes", "Rules", "Faults"]:
     if files[k]:
         w(f"| {k} | {fmt(files[k])} | {fmt(theorems[k])} |")
 w(f"| **all** | **{fmt(sum(files.values()))}** | **{fmt(sum(theorems.values()))}** |\n")
 w("Every theorem is closed by `decide +kernel` (or a short proof in the kernel): no `sorry`, no `native_decide`, no axioms beyond Lean's own.\n")
 (L / "REPORT.md").write_text("\n".join(out) + "\n", encoding="utf-8")
 summary = {"structure": {f"{a} {b}": v for (a, b), v in st.items()}, "constitution_units": len(const), "references": refs, "rules": rules,
+           "beyond_the_codes": {"references": ext_refs, "rules": ext_rules, "sources": ext_src},
            "faults": {"total": len(faults), "proved": sum(proved.values()), "by_kind": {f"{a}/{b}": v for (a, b), v in kind.items()}},
            "lean": {"files": dict(files), "theorems": dict(theorems)}}
 (L / "data").mkdir(exist_ok=True)

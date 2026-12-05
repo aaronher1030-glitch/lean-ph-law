@@ -20,6 +20,20 @@ for t in $(seq 1 50); do curl --compressed -o src/ecfr/title-$t.xml \
   "https://www.ecfr.gov/api/versioner/v1/full/2026-12-03/title-$t.xml"; done
 # Constitution as amended (GPO, House Document 110-50)
 curl -o src/const/CDOC-110hdoc50.htm https://www.govinfo.gov/content/pkg/CDOC-110hdoc50/html/CDOC-110hdoc50.htm
+# Public laws of the 119th Congress (govinfo bulk data)
+curl -o src/plaw/PLAW-119-public.zip https://www.govinfo.gov/bulkdata/PLAW/119/public/PLAW-119-public.zip
+# Federal Register documents (federalregister.gov API, no key): presidential documents, guidance, withdrawals, then their texts
+python3 tools/fr_fetch.py meta pres ext/fr/meta_pres.jsonl
+python3 tools/fr_fetch.py meta guid ext/fr/meta_guid.jsonl
+python3 tools/fr_fetch.py meta withdraw ext/fr/meta_withdraw.jsonl
+# the texts of the documents ext_pres.py / ext_guid.py select (list of document numbers in, plain text out)
+python3 tools/fr_fetch.py text ext/fr/pres_ids.txt ext/fr/pres_text.jsonl.zst
+# Supreme Court opinions (supremecourt.gov): bound volumes 552 on, slip opinions of the later terms
+python3 tools/scotus_fetch.py bound 552 582 ext/scotus/bound.jsonl
+python3 tools/scotus_fetch.py slip 17 26 ext/scotus/slip.jsonl
+# Constitution Annotated tables (Library of Congress, via govinfo): laws held unconstitutional, decisions overruled
+curl -o ext/conan/c2022-42.pdf https://www.govinfo.gov/content/pkg/GPO-CONAN-2022/pdf/GPO-CONAN-2022-42.pdf
+pdftotext -layout ext/conan/c2022-42.pdf ext/conan/c2022-42.txt
 ```
 
 Then:
@@ -32,14 +46,25 @@ Then:
 | Mechanical checks | `python3 tools/check.py build` | `build/candidates.jsonl` |
 | Definitions | `python3 tools/defs.py build` | `build/def_candidates.jsonl` |
 | Section texts | `python3 tools/bundle.py build` | `build/sections/*.jsonl` |
-| Structure and references | `python3 tools/gen_struct.py build .` | `UsLaw/Usc`, `UsLaw/Cfr` |
+| Structure and references | `python3 tools/gen_struct.py build .` | `UsLaw/Usc`, `UsLaw/Cfr` (with each title's index) |
+| Statutes outside the Code | `python3 tools/ext_stat.py src/usc/usc.zip src/plaw/PLAW-119-public.zip build` | `build/ext/stat.units.jsonl` |
+| Presidential instruments | `python3 tools/ext_pres.py select ext/fr build`, fetch the texts, then `python3 tools/ext_pres.py build ext/fr build` | `build/ext/pres.units.jsonl` |
+| Supreme Court tables | `python3 tools/ext_conan.py ext/conan/c2022-42.txt build` | `build/ext/held_table.jsonl`, `build/ext/overruled.jsonl` |
+| Supreme Court holdings | `python3 tools/ext_scotus.py ext/scotus build` | `build/ext/scotus.units.jsonl` |
+| Held unconstitutional, still in the Code | `python3 tools/ext_held.py src/usc/usc.zip build` | `build/ext/held.jsonl` |
+| Agency guidance | `python3 tools/ext_guid.py select ext/fr build`, fetch the texts, then `python3 tools/ext_guid.py build ext/fr build` | `build/ext/guid.units.jsonl` |
+| Structure and references beyond the codes | `python3 tools/gen_ext.py build .` | `UsLaw/Stat`, `UsLaw/Pres`, `UsLaw/Scotus`, `UsLaw/Guid` |
 | Rules | `python3 tools/gen_rules.py build .` | `UsLaw/Rules` |
 | Faults | `python3 tools/gen_faults.py build .` | `UsLaw/Faults`, `data/faults.jsonl` |
 | Report | `python3 tools/report.py build .` | `REPORT.md`, `data/summary.json` |
 
 The structure, reference and fault layers follow from the official text by these programs alone, except where a fault's
-evidence is a reading: the judgments on mechanical candidates (`build/triage.jsonl`), the readings of each section
-(`build/rules/*.jsonl`, the rules and the faults found in reading), their second review (`build/verify_*.jsonl`) and
-the review of overlapping definitions (`build/def_triage.jsonl`). A second reading of the subdivisions the first left
-unaccounted for (`build/rules/*_fill.jsonl`) only adds rules to those subdivisions. Those judgments are recorded in the Lean files
-themselves (each rule and each fault quotes its words and states its reason), not re-derived by the build.
+evidence is a reading: the judgments on mechanical candidates (`build/triage.jsonl`, `build/ext/triage.jsonl`), the
+readings of each section (`build/rules/*.jsonl`, the rules and the faults found in reading), their second review
+(`build/verify_*.jsonl`) and the review of overlapping definitions (`build/def_triage.jsonl`). A second reading of the
+subdivisions the first left unaccounted for (`build/rules/*_fill.jsonl`) only adds rules to those subdivisions. Those
+judgments are recorded in the Lean files themselves (each rule and each fault quotes its words and states its reason),
+not re-derived by the build. A judgment on a candidate carries over to a later parse when the citing provision, the
+target and the words are the same; when the parser of the CFR changes how it places paragraphs, `tools/cfr_remap.py`
+maps the identifiers the readings were recorded under to the new ones (`compute` per title with the old and the new
+parser, then `apply`).
